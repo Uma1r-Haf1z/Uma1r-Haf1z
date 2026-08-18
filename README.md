@@ -237,28 +237,6 @@ Trust me. 🤝
 
 ---
 
-# 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Uma1r-Haf1z&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Uma1r-Haf1z&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-# 🐍 Contribution Snake
-
-<div align="center">
-
-![Snake animation](https://raw.githubusercontent.com/Uma1r-Haf1z/Uma1r-Haf1z/output/github-contribution-grid-snake.svg)
-
-</div>
-
----
-
 # 🌐 Let's Connect
 
 I'm always open to:
