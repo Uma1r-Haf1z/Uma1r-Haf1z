@@ -253,7 +253,7 @@ Trust me. 🤝
 
 <div align="center">
 
-![Snake animation](https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake.svg)
+![Snake animation](https://raw.githubusercontent.com/Uma1r-Haf1z/Uma1r-Haf1z/output/github-contribution-grid-snake.svg)
 
 </div>
 
